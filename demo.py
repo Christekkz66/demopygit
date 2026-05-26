@@ -1,2 +1,2 @@
-print("hello")
-print("Welcome to programming")
+print('Hi')
+print('welcome user')
